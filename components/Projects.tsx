@@ -1,0 +1,90 @@
+'use client';
+
+import { motion } from 'motion/react';
+import { ArrowUpRight } from 'lucide-react';
+
+const projects = [
+  {
+    title: "Hantarp - MSP Website",
+    description: "Developed a business website for an MSP using Next.js, TypeScript, Tailwind, and Sanity CMS, achieving a 98/100 performance score and a 30% increase in client leads.",
+    image: "https://picsum.photos/seed/hantarp/800/600",
+    tags: ["Next.js", "TypeScript", "Sanity CMS", "Tailwind"],
+    color: "bg-zinc-100"
+  },
+  {
+    title: "Luxury by Flora",
+    description: "Built a modern fashion e-commerce site with Next.js, TypeScript, Framer Motion, and Sanity, reducing bounce rate by 40% and capturing 150+ leads in the first 3 weeks.",
+    image: "https://picsum.photos/seed/luxury/800/600",
+    tags: ["Next.js", "Framer Motion", "E-commerce"],
+    color: "bg-zinc-900 text-white"
+  },
+  {
+    title: "Jompa",
+    description: "Developed an AI-driven job freelancer platform for African Artisans using NextJS, Typescript, Tailwind, and MongoDB.",
+    image: "https://picsum.photos/seed/jompa/800/600",
+    tags: ["AI", "Next.js", "MongoDB"],
+    color: "bg-gradient-to-br from-blue-600 to-cyan-500 text-white"
+  },
+  {
+    title: "AI Resume Builder",
+    description: "Building a resume-generation tool using React, Tailwind, and OpenAI API to help users create optimised resumes in under a minute.",
+    image: "https://picsum.photos/seed/resume/800/600",
+    tags: ["React", "OpenAI", "Tailwind"],
+    color: "bg-zinc-100"
+  }
+];
+
+export default function Projects() {
+  return (
+    <section id="projects" className="py-24 px-4 max-w-6xl mx-auto">
+      <div className="flex justify-between items-end mb-12">
+        <motion.h2 
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="text-4xl md:text-6xl font-bold tracking-tight font-display"
+        >
+          Featured Projects
+        </motion.h2>
+        <a href="#" className="hidden md:flex items-center gap-2 bg-[#1A1A1A] text-white px-6 py-3 rounded-full font-medium hover:bg-black transition-colors">
+          View Works <span className="text-blue-400"><ArrowUpRight size={18} /></span>
+        </a>
+      </div>
+
+      <div className="grid md:grid-cols-2 gap-6">
+        {projects.map((project, index) => (
+          <motion.div 
+            key={index}
+            initial={{ opacity: 0, y: 40 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: index * 0.1 }}
+            className={`rounded-[2rem] p-8 md:p-10 flex flex-col justify-between group relative overflow-hidden ${project.color}`}
+          >
+            <div className="relative z-10">
+              <div className="flex flex-wrap gap-2 mb-6">
+                {project.tags.map((tag, i) => (
+                  <span key={i} className={`text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full ${project.color.includes('bg-zinc-900') ? 'bg-white/10' : 'bg-black/5'}`}>
+                    {tag}
+                  </span>
+                ))}
+              </div>
+              <h3 className="text-2xl md:text-3xl font-bold mb-4 font-display">{project.title}</h3>
+              <p className={`mb-8 max-w-md ${project.color.includes('bg-zinc-900') ? 'text-zinc-400' : 'text-zinc-700'}`}>
+                {project.description}
+              </p>
+            </div>
+            
+            <div className="relative w-full aspect-[4/3] rounded-xl overflow-hidden shadow-2xl transform group-hover:scale-[1.02] transition-transform duration-500">
+              <img src={project.image} alt={project.title} className="w-full h-full object-cover" />
+            </div>
+
+            <div className="absolute top-8 right-8 w-12 h-12 bg-white rounded-full flex items-center justify-center text-black opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 shadow-xl z-20">
+              <ArrowUpRight size={24} />
+            </div>
+          </motion.div>
+        ))}
+      </div>
+    </section>
+  );
+}
