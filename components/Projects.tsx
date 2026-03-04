@@ -7,30 +7,34 @@ const projects = [
   {
     title: "Hantarp - MSP Website",
     description: "Developed a business website for an MSP using Next.js, TypeScript, Tailwind, and Sanity CMS, achieving a 98/100 performance score and a 30% increase in client leads.",
-    image: "https://picsum.photos/seed/hantarp/800/600",
+    image: "/hantarp.png",
     tags: ["Next.js", "TypeScript", "Sanity CMS", "Tailwind"],
-    color: "bg-zinc-100"
+    color: "bg-zinc-100",
+    link: "https://www.hantarp.com"
   },
   {
     title: "Luxury by Flora",
     description: "Built a modern fashion e-commerce site with Next.js, TypeScript, Framer Motion, and Sanity, reducing bounce rate by 40% and capturing 150+ leads in the first 3 weeks.",
-    image: "https://picsum.photos/seed/luxury/800/600",
+    image: "/flora.png",
     tags: ["Next.js", "Framer Motion", "E-commerce"],
-    color: "bg-zinc-900 text-white"
+    color: "bg-zinc-900 text-white",
+    link: "https://www.luxurybyflora.com"
   },
   {
     title: "Jompa",
     description: "Developed an AI-driven job freelancer platform for African Artisans using NextJS, Typescript, Tailwind, and MongoDB.",
-    image: "https://picsum.photos/seed/jompa/800/600",
+    image: "/jompa.png",
     tags: ["AI", "Next.js", "MongoDB"],
-    color: "bg-gradient-to-br from-blue-600 to-cyan-500 text-white"
+    color: "bg-gradient-to-br from-blue-600 to-cyan-500 text-white",
+    link: "https://jompa-app.vercel.app/"
   },
   {
-    title: "AI Resume Builder",
+    title: "Nicon Luxury Hotel Booking Site",
     description: "Building a resume-generation tool using React, Tailwind, and OpenAI API to help users create optimised resumes in under a minute.",
-    image: "https://picsum.photos/seed/resume/800/600",
-    tags: ["React", "OpenAI", "Tailwind"],
-    color: "bg-zinc-100"
+    image: "/nicon.png",
+    tags: ["Next.js", "Laravel", "Tailwind"],
+    color: "bg-zinc-100",
+    link: "https://niconluxury.com"
   }
 ];
 

@@ -20,7 +20,7 @@ export default function About() {
           <div>
             <div className="flex items-center gap-3 mb-6">
               <div className="w-12 h-12 rounded-full overflow-hidden border-2 border-zinc-700">
-                <img src="https://picsum.photos/seed/vision/100/100" alt="Vision" className="w-full h-full object-cover" />
+                <img src="/profile.jpg" alt="Vision" className="w-full h-full object-cover" />
               </div>
               <h3 className="text-2xl font-bold font-display">My Vision <span className="text-blue-400">✦</span></h3>
             </div>
@@ -32,7 +32,7 @@ export default function About() {
           <div>
             <div className="flex items-center gap-3 mb-6">
               <div className="w-12 h-12 rounded-full overflow-hidden border-2 border-zinc-700">
-                <img src="https://picsum.photos/seed/goal/100/100" alt="Goal" className="w-full h-full object-cover" />
+                <img src="/profile.jpg" alt="Goal" className="w-full h-full object-cover" />
               </div>
               <h3 className="text-2xl font-bold font-display">My Goal <span className="text-blue-400">✦</span></h3>
             </div>
