@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'motion/react';
+import Image from 'next/image';
 
 export default function About() {
   return (
@@ -20,7 +21,7 @@ export default function About() {
           <div>
             <div className="flex items-center gap-3 mb-6">
               <div className="w-12 h-12 rounded-full overflow-hidden border-2 border-zinc-700">
-                <img src="/profile.jpg" alt="Vision" className="w-full h-full object-cover" />
+                <Image src="/profile.jpg" alt="Vision" width={48} height={48} className="w-full h-full object-cover" />
               </div>
               <h3 className="text-2xl font-bold font-display">My Vision <span className="text-blue-400">✦</span></h3>
             </div>
@@ -32,7 +33,7 @@ export default function About() {
           <div>
             <div className="flex items-center gap-3 mb-6">
               <div className="w-12 h-12 rounded-full overflow-hidden border-2 border-zinc-700">
-                <img src="/profile.jpg" alt="Goal" className="w-full h-full object-cover" />
+                <Image src="/profile.jpg" alt="Goal" width={48} height={48} className="w-full h-full object-cover" />
               </div>
               <h3 className="text-2xl font-bold font-display">My Goal <span className="text-blue-400">✦</span></h3>
             </div>

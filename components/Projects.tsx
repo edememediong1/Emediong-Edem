@@ -2,6 +2,8 @@
 
 import { motion } from 'motion/react';
 import { ArrowUpRight } from 'lucide-react';
+import Link from 'next/link';
+import Image from 'next/image';
 
 const projects = [
   {
@@ -50,20 +52,23 @@ export default function Projects() {
         >
           Featured Projects
         </motion.h2>
-        <a href="#" className="hidden md:flex items-center gap-2 bg-[#1A1A1A] text-white px-6 py-3 rounded-full font-medium hover:bg-black transition-colors">
+        <Link href="/projects" className="hidden md:flex items-center gap-2 bg-[#1A1A1A] text-white px-6 py-3 rounded-full font-medium hover:bg-black transition-colors">
           View Works <span className="text-blue-400"><ArrowUpRight size={18} /></span>
-        </a>
+        </Link>
       </div>
 
       <div className="grid md:grid-cols-2 gap-6">
         {projects.map((project, index) => (
-          <motion.div 
+          <motion.a 
+            href={project.link}
+            target="_blank"
+            rel="noopener noreferrer"
             key={index}
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: index * 0.1 }}
-            className={`rounded-[2rem] p-8 md:p-10 flex flex-col justify-between group relative overflow-hidden ${project.color}`}
+            className={`rounded-[2rem] p-8 md:p-10 flex flex-col justify-between group relative overflow-hidden block ${project.color}`}
           >
             <div className="relative z-10">
               <div className="flex flex-wrap gap-2 mb-6">
@@ -86,7 +91,7 @@ export default function Projects() {
             <div className="absolute top-8 right-8 w-12 h-12 bg-white rounded-full flex items-center justify-center text-black opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 shadow-xl z-20">
               <ArrowUpRight size={24} />
             </div>
-          </motion.div>
+          </motion.a>
         ))}
       </div>
     </section>

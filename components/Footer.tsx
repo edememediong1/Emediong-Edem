@@ -27,7 +27,7 @@ export default function Footer() {
           
           <div className="flex flex-col items-start md:items-end gap-6 max-w-sm">
             <p className="text-zinc-400 text-left md:text-right">
-              Whether you want to build a new application or need help with a project, I'm here to support you. Let's chat!
+              Whether you want to build a new application or need help with a project, I&apos;m here to support you. Let&apos;s chat!
             </p>
             <Link href="/contact" className="bg-gradient-to-r from-blue-600 to-cyan-500 text-white px-8 py-4 rounded-full font-bold flex items-center gap-3 hover:from-blue-500 hover:to-cyan-400 transition-all">
               Contact Emediong <ArrowUpRight size={20} />
